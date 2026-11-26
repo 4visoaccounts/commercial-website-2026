@@ -11,19 +11,19 @@
     "commonMetaRows": [
       {
         "label": "Version",
-        "value": "1.2"
+        "value": "1.3"
       },
       {
         "label": "In effect from",
-        "value": "16 November 2026"
+        "value": "26 November 2026"
       },
       {
         "label": "Last updated",
-        "value": "16 November 2026"
+        "value": "26 November 2026"
       },
       {
         "label": "Supersedes",
-        "value": "Privacy Policy v1.1 (05 October 2026)"
+        "value": "Privacy Policy v1.2 (16 November 2026)"
       },
       {
         "label": "Controller",
@@ -85,7 +85,7 @@
     {
       "id": "retention",
       "title": "How long we keep data",
-      "body": "<table>\n<thead><tr><th>Data</th><th>Retention</th><th>Why</th></tr></thead>\n<tbody>\n<tr><td>Account and profile data</td><td>Duration of the subscription plus 90 days</td><td>Platform operation and the customer's data-export window (Section 22.2 of the Agreement)</td></tr>\n<tr><td>Contract records: Order Forms, acceptance records, notices, renewal reminders</td><td>Duration of the contract plus 10 years</td><td>Belgian limitation period for contractual claims</td></tr>\n<tr><td>Billing and invoice records</td><td>10 years from invoice date</td><td>Belgian VAT and accounting retention rules (VAT Code art. 60; Code of Economic Law art. III.86)</td></tr>\n<tr><td>Security and audit logs</td><td>12 months</td><td>Incident investigation and compliance</td></tr>\n<tr><td>Support communications</td><td>3 years from resolution</td><td>Dispute resolution and service improvement</td></tr>\n<tr><td>Marketing contact data</td><td>Until you object or withdraw consent, or 2 years of inactivity</td><td>Consent, or legitimate interest for existing customers</td></tr>\n<tr><td>Invitation suppression record</td><td>Until you ask to be removed</td><td>Needed to keep honoring your refusal</td></tr>\n<tr><td>Website analytics (Google Analytics 4)</td><td>Event data: 2 months. User identifiers: 14 months from your last visit</td><td>Trend analysis; data minimization</td></tr>\n<tr><td>Platform analytics (PostHog)</td><td>12 months</td><td>Trend analysis; data minimization</td></tr>\n<tr><td>Cookie consent records (Cookiebot)</td><td>12 months</td><td>Proof of your consent</td></tr>\n<tr><td>Backups</td><td>30-day rolling window</td><td>Disaster recovery; then overwritten</td></tr>\n</tbody>\n</table>\n<p>Data that is no longer required is deleted or irreversibly anonymized. On termination of a subscription, the customer may ask for earlier deletion of platform content, except where retention is required by law.</p>",
+      "body": "<table>\n<thead><tr><th>Data</th><th>Retention</th><th>Why</th></tr></thead>\n<tbody>\n<tr><td>Account and profile data</td><td>Duration of the subscription plus 90 days</td><td>Platform operation and the customer's data-export window (Section 22.2 of the Agreement)</td></tr>\n<tr><td>Contract records: Order Forms, acceptance records, notices, renewal reminders</td><td>Duration of the contract plus 10 years</td><td>Belgian limitation period for contractual claims</td></tr>\n<tr><td>Billing and invoice records</td><td>10 years from invoice date</td><td>Belgian VAT and accounting retention rules (VAT Code art. 60; Code of Economic Law art. III.86)</td></tr>\n<tr><td>Security and audit logs</td><td>12 months</td><td>Incident investigation and compliance</td></tr>\n<tr><td>Support communications</td><td>3 years from resolution</td><td>Dispute resolution and service improvement</td></tr>\n<tr><td>Marketing contact data</td><td>Until you object or withdraw consent, or 2 years of inactivity</td><td>Consent, or legitimate interest for existing customers</td></tr>\n<tr><td>Invitation suppression record</td><td>Until you ask to be removed</td><td>Needed to keep honoring your refusal</td></tr>\n<tr><td>Website analytics (Google Analytics 4)</td><td>Event data: 2 months. User identifiers: 14 months from your last visit</td><td>Trend analysis; data minimization</td></tr>\n<tr><td>Platform analytics (PostHog)</td><td>12 months</td><td>Trend analysis; data minimization</td></tr>\n<tr><td>Cookie consent records (Cookiebot)</td><td>12 months</td><td>Proof of your consent</td></tr>\n<tr><td>Backups</td><td>Up to 35 days</td><td>Disaster recovery; then overwritten</td></tr>\n</tbody>\n</table>\n<p>Data that is no longer required is deleted or irreversibly anonymized. On termination of a subscription, the customer may ask for earlier deletion of platform content, except where retention is required by law.</p>",
       "cookieDeclaration": false
     },
     {
