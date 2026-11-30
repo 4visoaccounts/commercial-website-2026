@@ -121,7 +121,8 @@
                                     {% endif %}
                                 </div>
 
-                                <div x-show="active === {{ loop.index0 }}">
+                                {# x-cloak on all but the first: hidden from first paint, so the section doesn't shrink ~400px when Alpine starts (that shift made /#benefits and /#about overshoot) #}
+                                <div x-show="active === {{ loop.index0 }}"{% if not loop.first %} x-cloak{% endif %}>
                                     {% if feature.commonDescription ?? null %}
                                         <p class="text-white mt-6 min-h-20">{{ feature.commonDescription|striptags }}</p>
                                     {% endif %}
