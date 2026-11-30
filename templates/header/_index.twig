@@ -3,6 +3,8 @@
 {# ========================================================================== #}
 {% set hideMenu = hideMenu is defined ? hideMenu : false %}
 {% set links = header.commonLinks.all() ?? [] %}
+{# Bare "#section" links point at homepage sections; off the homepage they need "/" in front #}
+{% set anchorBase = craft.app.request.pathInfo == '' ? '' : '/' %}
 
 {# ========================================================================== #}
 {# Header Index #}
@@ -52,14 +54,16 @@
                     {% for item in links %}
                         {% set link = item.commonLink ?? null %}
                         {% if link %}
+                            {% set url = link.url ?? '#' %}
+                            {% set url = url starts with '#' ? anchorBase ~ url : url %}
                             {% if loop.last %}
                                 {% include 'components/button' with {
-                                    href: link.url ?? '#',
+                                    href: url,
                                     text: link.text ?? '',
                                     variant: 'primary',
                                 } %}
                             {% else %}
-                                <a href="{{ link.url ?? '#' }}" class="text-dark no-underline text-[16px] font-medium hover:text-primary transition-colors">
+                                <a href="{{ url }}" class="text-dark no-underline text-[16px] font-medium hover:text-primary transition-colors">
                                     {{ link.text }}
                                 </a>
                             {% endif %}
@@ -103,14 +107,16 @@
                 {% for item in links %}
                     {% set link = item.commonLink ?? null %}
                     {% if link %}
+                        {% set url = link.url ?? '#' %}
+                        {% set url = url starts with '#' ? anchorBase ~ url : url %}
                         {% if loop.last %}
                             {% include 'components/button' with {
-                                href: link.url ?? '#',
+                                href: url,
                                 text: link.text ?? '',
                                 variant: 'white',
                             } %}
                         {% else %}
-                            <a href="{{ link.url ?? '#' }}" @click="open = false"
+                            <a href="{{ url }}" @click="open = false"
                                class="text-white no-underline text-2xl font-medium hover:text-peach transition-colors">
                                 {{ link.text }}
                             </a>
